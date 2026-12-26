@@ -1,7 +1,7 @@
 url: https://api.staging.matchbiz.fr/healthz
 status: up
 code: 200
-responseTime: 718
-lastUpdated: 2026-12-26T16:41:01.498Z
+responseTime: 623
+lastUpdated: 2026-12-26T20:28:04.966Z
 startTime: 2026-01-07T16:14:41.106Z
 generator: Upptime <https://github.com/upptime/upptime>
